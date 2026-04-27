@@ -2,7 +2,7 @@ import React from 'react';
 import '../styles/design-system.css';
 import './Contact.css';
 
- Contact = () =>
+const Contact = () =>
   React.createElement(
     'main',
     null,
