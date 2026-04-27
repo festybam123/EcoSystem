@@ -1,0 +1,47 @@
+/* About Page Styles */
+.about-who, .about-mission, .about-vision, .about-founder, .about-values {
+  text-align: center;
+}
+
+.founder-message {
+  font-size: 1.2em;
+  color: var(--blue);
+  background: #e3f2fd;
+  border-left: 6px solid var(--orange);
+  margin: 2em auto;
+  padding: 1.5em 2em;
+  max-width: 700px;
+  font-style: italic;
+  border-radius: 8px;
+}
+
+.core-values-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5em;
+  list-style: none;
+  padding: 0;
+  margin: 2em 0 0 0;
+}
+.core-values-list li {
+  background: var(--green);
+  color: var(--text-light);
+  padding: 0.8em 2em;
+  border-radius: 20px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  font-size: 1.1em;
+  box-shadow: 0 2px 8px rgba(44,125,50,0.07);
+}
+
+@media (max-width: 700px) {
+  .founder-message {
+    padding: 1em 0.5em;
+    font-size: 1em;
+  }
+  .core-values-list {
+    flex-direction: column;
+    gap: 0.7em;
+  }
+}

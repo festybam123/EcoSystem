@@ -1,0 +1,41 @@
+/* Contact Page Styles */
+.contact-section {
+  text-align: center;
+}
+
+.contact-info {
+  margin: 2em 0 2.5em 0;
+  font-size: 1.1em;
+  color: #444;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2em;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.contact-input, .contact-textarea {
+  width: 100%;
+  padding: 0.9em 1em;
+  border: 1.5px solid var(--blue);
+  border-radius: 6px;
+  font-size: 1em;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border 0.2s;
+}
+.contact-input:focus, .contact-textarea:focus {
+  border: 2px solid var(--green);
+}
+.contact-textarea {
+  resize: vertical;
+}
+
+@media (max-width: 700px) {
+  .contact-form {
+    max-width: 98%;
+  }
+}

@@ -1,0 +1,125 @@
+/* Home Page Styles */
+.hero-section {
+  background: url('/public/hero-bg.jpg') center/cover no-repeat, linear-gradient(rgba(44,125,50,0.7), rgba(21,101,192,0.5));
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.hero-bg {
+  width: 100%;
+  min-height: 60vh;
+  background: linear-gradient(90deg, rgba(44,125,50,0.7) 0%, rgba(21,101,192,0.5) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: var(--text-light);
+  padding: 3em 1em;
+}
+.hero-content h1 {
+  font-size: 2.8em;
+  font-weight: 900;
+  margin-bottom: 0.5em;
+}
+.hero-subtext {
+  font-size: 1.3em;
+  margin-bottom: 2em;
+  color: #e3f2fd;
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.who-we-are {
+  background: var(--gray-bg);
+  text-align: center;
+}
+
+.focus-areas {
+  background: var(--text-light);
+}
+.focus-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+  margin-top: 2em;
+}
+.focus-cards .card {
+  flex: 1 1 220px;
+  min-width: 220px;
+  max-width: 320px;
+  text-align: left;
+  background: #fff;
+  border-left: 6px solid var(--green);
+}
+
+.featured-project {
+  background: var(--blue);
+  color: var(--text-light);
+  text-align: center;
+}
+.featured-project .card {
+  background: #e3f2fd;
+  color: var(--text-dark);
+  border-left: 6px solid var(--orange);
+}
+
+.impact {
+  background: var(--gray-bg);
+  text-align: center;
+}
+.impact-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin-top: 2em;
+}
+.impact-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5em 2em;
+  font-size: 1.3em;
+  color: var(--green);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(44,125,50,0.07);
+}
+.impact-card span {
+  font-size: 2em;
+  color: var(--orange);
+  display: block;
+}
+
+.cta {
+  background: var(--orange);
+  color: var(--text-light);
+  text-align: center;
+}
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1.5em;
+}
+
+@media (max-width: 900px) {
+  .focus-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .impact-stats {
+    flex-direction: column;
+    gap: 1em;
+  }
+  .cta-buttons, .hero-buttons {
+    flex-direction: column;
+    gap: 0.7em;
+  }
+}

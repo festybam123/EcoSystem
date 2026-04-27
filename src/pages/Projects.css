@@ -1,0 +1,50 @@
+/* Projects Page Styles */
+.projects-section {
+  text-align: center;
+}
+
+.project-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+  margin-top: 2.5em;
+}
+
+.project-block {
+  background: #fff;
+  border-left: 6px solid var(--orange);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(245,124,0,0.07);
+  padding: 2em 1.5em;
+  min-width: 220px;
+  max-width: 320px;
+  text-align: left;
+  font-size: 1.1em;
+}
+.project-block h3 {
+  color: var(--blue);
+  font-size: 1.2em;
+  margin-bottom: 0.7em;
+}
+.project-block ul {
+  padding-left: 1.2em;
+  margin: 0;
+}
+.project-block li {
+  margin-bottom: 0.5em;
+  color: #444;
+  font-size: 1em;
+}
+
+@media (max-width: 900px) {
+  .project-details {
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+  }
+  .project-block {
+    width: 90%;
+    max-width: 100%;
+  }
+}

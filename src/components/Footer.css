@@ -1,0 +1,21 @@
+.main-footer {
+  margin-top: 2px;
+  background: #1a3a2a;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0 1rem 0;
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+.main-footer a {
+  color: #ff6600;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+.main-footer a:hover {
+  text-decoration: underline;
+}
+.footer-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
